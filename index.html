@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybergeta - Tu Ciber Gamer</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+            background-image: url('Mesa de trabajo 1.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+        }
+
+        /* Barra de navegación */
+        header {
+            background-color: rgba(0, 0, 0, 0.85); 
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #b026ff;
+            box-shadow: 0 0 15px rgba(176, 38, 255, 0.4);
+            position: fixed;
+            width: calc(100% - 80px);
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #00f3ff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 60px;
+            filter: drop-shadow(0px 0px 5px #00f3ff);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #b026ff;
+        }
+
+        .active {
+            color: #00f3ff;
+            border-bottom: 2px solid #00f3ff;
+            padding-bottom: 5px;
+        }
+
+        /* Sección principal (Hero) */
+        .hero {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url('hero banner.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 65vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 2px solid #00f3ff;
+            padding-top: 90px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            text-shadow: 0 0 10px #b026ff, 0 0 20px #b026ff;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-top: 15px;
+        }
+
+        .btn {
+            margin-top: 25px;
+            padding: 12px 30px;
+            background-color: transparent;
+            color: #00f3ff;
+            border: 2px solid #00f3ff;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 0 10px rgba(0, 243, 255, 0.3);
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background-color: #00f3ff;
+            color: #000;
+            box-shadow: 0 0 20px rgba(0, 243, 255, 0.8);
+        }
+
+        /* NUEVO: Contenedor de la distribución de tres columnas */
+        .main-layout {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            max-width: 1300px;
+            margin: 40px auto;
+            gap: 20px;
+            padding: 0 20px;
+        }
+
+        /* Sección de contenido (centro) */
+        .content {
+            flex: 2; /* Toma más espacio que los lados */
+            padding: 40px;
+            text-align: center;
+            background-color: rgba(0, 0, 0, 0.6);
+            border-radius: 15px;
+            border: 1px solid rgba(176, 38, 255, 0.3);
+            backdrop-filter: blur(5px);
+        }
+
+        /* NUEVO: Tarjetas de publicidad (lados) */
+        .ad-card {
+            flex: 1; /* Espacio equitativo para los anuncios */
+            max-width: 240px;
+            min-height: 350px;
+            background-color: rgba(0, 0, 0, 0.8);
+            border: 2px dashed #00f3ff; /* Línea punteada de anuncio */
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            backdrop-filter: blur(5px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
+        }
+
+        .ad-card h3 {
+            color: #b026ff;
+            margin-top: 0;
+            text-shadow: 0 0 5px #b026ff;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+        }
+
+        .ad-card p {
+            color: #888;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        /* Diseño responsivo para pantallas celulares/pequeñas */
+        @media (max-width: 950px) {
+            .main-layout {
+                flex-direction: column;
+                align-items: center;
+            }
+            .ad-card {
+                max-width: 100%;
+                width: calc(100% - 40px);
+                min-height: auto;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="Logo ciber.png" alt="Logo Cybergeta"> 
+            Cybergeta
+        </a>
+        <nav>
+            <a href="index.html" class="active">Inicio</a>
+            <a href="equipos.html">Equipos</a>
+            <a href="tarifas.html">Precios</a>
+            <a href="torneos.html">Torneos</a>
+            <a href="snacks.html">Snacks</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Sube tu Ki de Gaming</h1>
+        <p>Las mejores computadoras, internet de alta velocidad y ambiente e-sports para que domines tus partidas. ¡Bienvenido a Cybergeta!</p>
+        <a href="tarifas.html" class="btn">Reserva tu PC</a>
+    </section>
+
+    <div class="main-layout">
+        
+        <aside class="ad-card"><a href="https://23110272-cmd.github.io/alfasoni2.0/" target="_blank"><img src="alfasoniJPG.jpg" alt="" width="253" height="395"></a> </aside>
+
+        <section class="content">
+          <h2>Poder de Clase Alta</h2>
+            <p>En este espacio puedes agregar información sobre tu ciber para la tarea. Por ejemplo, cuánto cuesta la hora, qué juegos tienen instalados, o si venden snacks y bebidas.</p>
+            <p>Contamos con infraestructura de fibra óptica simétrica y periféricos mecánicos para garantizar que tu experiencia de juego sea competitiva y libre de lag.</p>
+      </section>
+
+      <aside class="ad-card"><a href="https://cessarflores.github.io/Restaurante-Olas-Altas" target="_blank"><img src="Publicidad%20empresa.jpg" alt="" width="245" height="331"></a> </aside>
+
+</div>
+
+</body>
+</html>

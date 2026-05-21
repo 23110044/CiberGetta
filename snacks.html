@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snacks y Bebidas - Cybergeta</title>
+    <style>
+        /* CSS Base de siempre */
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #ffffff; background-image: url('Mesa de trabajo 1.jpg'); background-size: cover; background-attachment: fixed; background-position: center; }
+        header { background-color: rgba(0, 0, 0, 0.85); padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #b026ff; box-shadow: 0 0 15px rgba(176, 38, 255, 0.4); position: fixed; width: calc(100% - 80px); top: 0; z-index: 1000; }
+        .logo { display: flex; align-items: center; gap: 15px; font-size: 24px; font-weight: bold; color: #00f3ff; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; }
+        .logo img { height: 60px; filter: drop-shadow(0px 0px 5px #00f3ff); }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; transition: color 0.3s; }
+        nav a:hover { color: #b026ff; }
+        .active { color: #00f3ff; border-bottom: 2px solid #00f3ff; padding-bottom: 5px; }
+
+        /* Estilos de la página */
+        .container { padding: 120px 50px 50px 50px; max-width: 1100px; margin: 0 auto; }
+        .page-header { text-align: center; margin-bottom: 50px; }
+        .page-header h1 { font-size: 3rem; text-shadow: 0 0 10px #b026ff; color: #fff; }
+        .page-header p { font-size: 1.2rem; color: #00f3ff; }
+
+        /* Cuadrícula del Menú */
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .menu-category { background-color: rgba(0, 0, 0, 0.7); border: 2px solid #b026ff; border-radius: 15px; padding: 30px; backdrop-filter: blur(5px); }
+        .menu-category h2 { text-align: center; color: #00f3ff; border-bottom: 1px dashed #b026ff; padding-bottom: 10px; margin-top: 0; }
+        
+        .menu-item { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding: 15px 0; }
+        .menu-item:last-child { border-bottom: none; }
+        .item-info h4 { margin: 0 0 5px 0; font-size: 1.1rem; color: #fff; }
+        .item-info p { margin: 0; font-size: 0.9rem; color: #aaa; }
+        .item-price { font-weight: bold; color: #00f3ff; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="Logo ciber.png" alt="Logo Cybergeta">
+            Cybergeta
+        </a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="equipos.html">Equipos</a>
+            <a href="tarifas.html">Precios</a>
+            <a href="torneos.html">Torneos</a>
+            <a href="snacks.html" class="active">Snacks</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="page-header">
+            <h1>Recarga tu Energía</h1>
+            <p>Pociones y semillas del ermitaño para aguantar la noche entera.</p>
+        </section>
+
+        <div class="menu-grid">
+            <div class="menu-category">
+                <h2>Pociones de Energía</h2>
+                
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Monster / RedBull</h4>
+                        <p>Energía pura para los reflejos</p>
+                    </div>
+                    <div class="item-price">$45 MXN</div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Refrescos de Cola</h4>
+                        <p>600ml bien fríos</p>
+                    </div>
+                    <div class="item-price">$20 MXN</div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Agua Embotellada</h4>
+                        <p>Para la hidratación táctica</p>
+                    </div>
+                    <div class="item-price">$15 MXN</div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h2>Semillas del Ermitaño</h2>
+                
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Maruchan Preparada</h4>
+                        <p>Con limón, salsa y valentina</p>
+                    </div>
+                    <div class="item-price">$35 MXN</div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Nachos con Queso</h4>
+                        <p>Crujientes y calientes</p>
+                    </div>
+                    <div class="item-price">$40 MXN</div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Papas Fritas y Dulces</h4>
+                        <p>Variedad de Sabritas y chocolates</p>
+                    </div>
+                    <div class="item-price">$20 MXN</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precios y Tarifas - Cybergeta</title>
+    <style>
+        /* CSS Base (Mismo estilo que index.html para consistencia) */
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #ffffff; background-image: url('Mesa de trabajo 1.jpg'); background-size: cover; background-attachment: fixed; background-position: center; }
+        header { background-color: rgba(0, 0, 0, 0.85); padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #b026ff; box-shadow: 0 0 15px rgba(176, 38, 255, 0.4); position: fixed; width: calc(100% - 80px); top: 0; z-index: 1000; }
+        .logo { display: flex; align-items: center; gap: 15px; font-size: 24px; font-weight: bold; color: #00f3ff; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; }
+        /* Usando Logo ciber.png */
+        .logo img { height: 60px; filter: drop-shadow(0px 0px 5px #00f3ff); }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; transition: color 0.3s; }
+        nav a:hover { color: #b026ff; }
+        .active { color: #00f3ff; border-bottom: 2px solid #00f3ff; padding-bottom: 5px; }
+
+        /* Estilos específicos de esta página */
+        .container { padding: 120px 50px 50px 50px; max-width: 1000px; margin: 0 auto; }
+        .page-header { text-align: center; margin-bottom: 50px; }
+        .page-header h1 { font-size: 3rem; text-shadow: 0 0 10px #b026ff; color: #fff; }
+        .page-header p { font-size: 1.2rem; color: #00f3ff; }
+
+        /* Tabla de Precios */
+        .pricing-table { background-color: rgba(0, 0, 0, 0.7); border: 2px solid #00f3ff; border-radius: 15px; backdrop-filter: blur(5px); box-shadow: 0 0 15px rgba(0, 243, 255, 0.3); width: 100%; border-collapse: collapse; overflow: hidden; margin-bottom: 40px; }
+        .pricing-table th, .pricing-table td { text-align: left; padding: 20px 30px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .pricing-table th { background-color: #000; color: #b026ff; text-transform: uppercase; font-size: 1.1rem; }
+        .pricing-table th:last-child { text-align: right; }
+        .pricing-table td:last-child { text-align: right; font-weight: bold; color: #fff; font-size: 1.1rem; }
+        .pricing-table tr:hover { background-color: rgba(176, 38, 255, 0.1); }
+        .pro-price { color: #00f3ff; font-weight: bold; }
+
+        /* Promociones */
+        .promo-title { text-align: center; margin-top: 50px; color: #fff; text-shadow: 0 0 5px rgba(255,255,255,0.5); font-size: 1.8rem; }
+        .promos-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .promo-card { background-color: rgba(0, 0, 0, 0.8); border: 1px dashed #b026ff; border-radius: 10px; padding: 25px; text-align: center; transition: all 0.3s; }
+        .promo-card:hover { border-style: solid; box-shadow: 0 0 10px rgba(176, 38, 255, 0.4); }
+        .promo-card h4 { color: #00f3ff; margin-top: 0; }
+        .promo-card .old-price { text-decoration: line-through; color: #888; margin-right: 10px; }
+        .promo-card .new-price { font-size: 1.3rem; color: #fff; font-weight: bold; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="Logo ciber.png" alt="Logo Cybergeta"> Cybergeta
+        </a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="equipos.html">Equipos</a>
+            <a href="tarifas.html">Precios</a>
+            <a href="snacks.html">Snacks</a>
+	    <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="page-header">
+            <h1>Tarifas de Ki</h1>
+            <p>Invierte en tu poder, domina el servidor.</p>
+        </section>
+
+        <table class="pricing-table">
+            <thead>
+                <tr>
+                    <th>Tiempo</th>
+                    <th>Zona Saiyan (Nivel 1)</th>
+                    <th>Zona Elite (Nivel Dios)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1 Hora</td>
+                    <td>$20 MXN</td>
+                    <td class="pro-price">$35 MXN</td>
+                </tr>
+                <tr>
+                    <td>3 Horas</td>
+                    <td>$55 MXN</td>
+                    <td class="pro-price">$90 MXN</td>
+                </tr>
+                <tr>
+                    <td>5 Horas + 1 Gratis</td>
+                    <td>$100 MXN</td>
+                    <td class="pro-price">$160 MXN</td>
+                </tr>
+                <tr>
+                    <td>Tiempo Libre (Solo Lun-Jue)</td>
+                    <td>$150 MXN (8hrs)</td>
+                    <td class="pro-price">No Disponible</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3 class="promo-title">Promociones Especiales</h3>
+        <section class="promos-container">
+            <div class="promo-card">
+                <h4>Paquete "Noche Larga"</h4>
+                <p>Jueves y Viernes de 9PM a 6AM</p>
+                <p><span class="old-price">$160</span><span class="new-price">$110 MXN</span></p>
+            </div>
+            <div class="promo-card">
+                <h4>Fin de Semana Total</h4>
+                <p>Sábado y Domingo, 12 horas seguidas</p>
+                <p><span class="old-price">$240</span><span class="new-price">$180 MXN</span></p>
+            </div>
+            <div class="promo-card">
+                <h4>Nuevo Saiyan</h4>
+                <p>Tu primera hora en Zona Saiyan ¡GRATIS!</p>
+                <p><span class="new-price">0 MXN</span></p>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

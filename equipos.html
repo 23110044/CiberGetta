@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Equipos - Cybergeta</title>
+    <style>
+        /* CSS Base (Mismo estilo que index.html para consistencia) */
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #ffffff; background-image: url('Mesa de trabajo 1.jpg'); background-size: cover; background-attachment: fixed; background-position: center; }
+        header { background-color: rgba(0, 0, 0, 0.85); padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #b026ff; box-shadow: 0 0 15px rgba(176, 38, 255, 0.4); position: fixed; width: calc(100% - 80px); top: 0; z-index: 1000; }
+        .logo { display: flex; align-items: center; gap: 15px; font-size: 24px; font-weight: bold; color: #00f3ff; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; }
+        /* Usando Logo ciber.png */
+        .logo img { height: 60px; filter: drop-shadow(0px 0px 5px #00f3ff); }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; transition: color 0.3s; }
+        nav a:hover { color: #b026ff; }
+        .active { color: #00f3ff; border-bottom: 2px solid #00f3ff; padding-bottom: 5px; }
+
+        /* Estilos específicos de esta página */
+        .container { padding: 120px 50px 50px 50px; /* Ajuste para el header fijo */ max-width: 1200px; margin: 0 auto; }
+        .page-header { text-align: center; margin-bottom: 50px; }
+        .page-header h1 { font-size: 3rem; text-shadow: 0 0 10px #b026ff; color: #fff; }
+        .page-header p { font-size: 1.2rem; color: #00f3ff; }
+
+        /* Sección de Hardware */
+        .spec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 60px; }
+        .spec-card { background-color: rgba(0, 0, 0, 0.7); border: 2px solid #b026ff; border-radius: 15px; padding: 30px; text-align: center; backdrop-filter: blur(5px); box-shadow: 0 0 10px rgba(176, 38, 255, 0.2); }
+        .spec-card:hover { border-color: #00f3ff; box-shadow: 0 0 20px rgba(0, 243, 255, 0.4); }
+        .spec-card h3 { font-size: 1.8rem; margin-top: 0; color: #fff; text-shadow: 0 0 5px rgba(255,255,255,0.5); }
+        .spec-card .price { font-size: 1.2rem; color: #00f3ff; font-weight: bold; margin-bottom: 20px; }
+        .spec-list { text-align: left; list-style: none; padding: 0; }
+        .spec-list li { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; }
+        .spec-list li::before { content: '>'; color: #00f3ff; margin-right: 10px; font-weight: bold; }
+
+        /* Sección de Juegos */
+        .games-list { background-color: rgba(0, 0, 0, 0.7); border: 1px solid rgba(0, 243, 255, 0.3); border-radius: 15px; padding: 40px; margin-top: 40px; }
+        .games-list h2 { text-align: center; color: #00f3ff; text-shadow: 0 0 10px #00f3ff; margin-bottom: 30px; }
+        .games-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; }
+         .game-tag { 
+            background-color: #b026ff; 
+            color: #000; 
+            font-weight: bold; 
+            text-align: center; 
+            padding: 10px; 
+            border-radius: 5px; 
+            text-transform: uppercase; 
+            cursor: pointer; /* Cambiado para que se sienta como un botón clickable */
+            transition: background 0.3s; 
+            text-decoration: none; /* Elimina el subrayado por defecto de los enlaces */
+        }
+        .game-tag:hover { 
+            background-color: #00f3ff; 
+        }
+        .game-tag:hover { background-color: #00f3ff; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="Logo ciber.png" alt="Logo Cybergeta"> Cybergeta
+        </a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="equipos.html">Equipos</a>
+            <a href="tarifas.html">Precios</a>
+            <a href="snacks.html">Snacks</a>
+	    <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="page-header">
+            <h1>Arsenal Tecnológico</h1>
+            <p>Poder puro para que nadie detenga tu progreso. Solo lo mejor.</p>
+        </section>
+
+        <section class="spec-grid">
+            <div class="spec-card">
+                <h3>Zona Saiyan</h3>
+                <p class="price">PC Nivel 1</p>
+                <ul class="spec-list">
+                    <li>Intel Core i5-13400F</li>
+                    <li>NVIDIA RTX 3060 12GB</li>
+                    <li>16GB RAM DDR5</li>
+                    <li>Monitor 144Hz 1ms</li>
+                    <li>Silla Ergonómica</li>
+                </ul>
+            </div>
+
+            <div class="spec-card pro">
+                <h3>Zona Elite</h3>
+                <p class="price">PC Nivel Dios</p>
+                <ul class="spec-list">
+                    <li>Intel Core i9-14900K</li>
+                    <li>NVIDIA RTX 4080 16GB</li>
+                    <li>32GB RAM DDR5</li>
+                    <li>Monitor 240Hz 2K</li>
+                    <li>Periféricos Mecánicos Premium</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="games-list">
+            <h2>Juegos Preinstalados y Listos</h2>
+            <div class="games-grid">
+                <a href="https://www.leagueoflegends.com/es-mx/" target="_blank" class="game-tag">League of Legends</a>
+                <a href="https://playvalorant.com/" target="_blank" class="game-tag">Valorant</a>
+                <a href="https://www.callofduty.com/warzone" target="_blank" class="game-tag">Call of Duty: Warzone</a>
+                <a href="https://www.cyberpunk.net/" target="_blank" class="game-tag">Cyberpunk 2077</a>
+                <a href="https://en.bandainamcoent.eu/elden-ring/elden-ring" target="_blank" class="game-tag">Elden Ring</a>
+                <a href="https://www.minecraft.net/es-es" target="_blank" class="game-tag">Minecraft</a>
+                <a href="https://www.roblox.com/" target="_blank" class="game-tag">Roblox</a>
+                <a href="https://en.bandainamcoent.eu/dragon-ball/dragon-ball-fighterz" target="_blank" class="game-tag">Dragon Ball FighterZ</a>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

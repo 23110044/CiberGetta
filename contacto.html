@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Cybergeta</title>
+    <style>
+        /* CSS Base (Consistencia con el resto del sitio) */
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #ffffff; background-image: url('Mesa de trabajo 1.jpg'); background-size: cover; background-attachment: fixed; background-position: center; }
+        header { background-color: rgba(0, 0, 0, 0.85); padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #b026ff; box-shadow: 0 0 15px rgba(176, 38, 255, 0.4); position: fixed; width: calc(100% - 80px); top: 0; z-index: 1000; }
+        .logo { display: flex; align-items: center; gap: 15px; font-size: 24px; font-weight: bold; color: #00f3ff; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; }
+        .logo img { height: 60px; filter: drop-shadow(0px 0px 5px #00f3ff); }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; transition: color 0.3s; }
+        nav a:hover { color: #b026ff; }
+        .active { color: #00f3ff; border-bottom: 2px solid #00f3ff; padding-bottom: 5px; }
+
+        /* Contenedor principal */
+        .container { padding: 120px 20px 50px 20px; max-width: 1300px; margin: 0 auto; }
+        .page-header { text-align: center; margin-bottom: 50px; }
+        .page-header h1 { font-size: 3rem; text-shadow: 0 0 10px #b026ff; color: #fff; }
+        .page-header p { font-size: 1.2rem; color: #00f3ff; }
+
+        /* ACTUALIZADO: Envoltura para las 3 tarjetas de contacto */
+        .contact-wrapper { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; align-items: start; }
+
+        /* Estilo general para las tarjetas */
+        .contact-card { background-color: rgba(0, 0, 0, 0.7); border: 1px solid rgba(176, 38, 255, 0.2); border-radius: 15px; padding: 30px; backdrop-filter: blur(5px); box-shadow: 0 0 15px rgba(0, 0, 0, 0.5); }
+        
+        /* Detalles específicos por tarjeta */
+        .info-col { border-left: 4px solid #b026ff; }
+        .form-col { border: 2px solid #00f3ff; background-color: rgba(0, 0, 0, 0.8); }
+        .faq-col { border-right: 4px solid #b026ff; }
+
+        .map-placeholder { width: 100%; height: 200px; background-color: #111; border-radius: 10px; border: 1px solid #b026ff; display: flex; align-items: center; justify-content: center; color: #555; font-style: italic; margin-bottom: 20px; }
+        
+        h3 { color: #00f3ff; margin-top: 0; text-shadow: 0 0 5px rgba(0, 243, 255, 0.3); font-size: 1.4rem; text-transform: uppercase; border-bottom: 1px dashed rgba(255,255,255,0.1); padding-bottom: 10px; }
+        p { line-height: 1.6; color: #ccc; }
+
+        /* Estilos del Formulario */
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; color: #00f3ff; margin-bottom: 5px; font-weight: bold; font-size: 0.9rem; }
+        .form-control { width: calc(100% - 22px); padding: 10px; background-color: #000; border: 1px solid #b026ff; color: #fff; border-radius: 5px; transition: all 0.3s; }
+        .form-control:focus { outline: none; border-color: #00f3ff; box-shadow: 0 0 5px #00f3ff; }
+        textarea.form-control { height: 80px; resize: vertical; }
+        
+        .btn { width: 100%; padding: 12px; background-color: #b026ff; color: #000; font-weight: bold; text-transform: uppercase; border: none; border-radius: 5px; cursor: pointer; transition: background 0.3s; margin-top: 10px; }
+        .btn:hover { background-color: #00f3ff; box-shadow: 0 0 10px #00f3ff; }
+
+        /* Estilos de la nueva tarjeta de Preguntas Frecuentes */
+        .faq-item { margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 10px; }
+        .faq-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .faq-item h4 { margin: 0 0 5px 0; color: #fff; font-size: 1rem; }
+        .faq-item p { margin: 0; font-size: 0.85rem; color: #aaa; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="Logo ciber.png" alt="Logo Cybergeta">
+            Cybergeta
+        </a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="equipos.html">Equipos</a>
+            <a href="tarifas.html">Precios</a>
+            <a href="torneos.html">Torneos</a>
+            <a href="snacks.html">Snacks</a>
+            <a href="contacto.html" class="active">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="page-header">
+            <h1>Transmisión Directa</h1>
+            <p>Envía tu reserva o aclara tus dudas con el staff técnico.</p>
+        </section>
+
+        <section class="contact-wrapper">
+            
+            <div class="contact-card info-col"> <a href="https://23110044.github.io/CiberGetta/index.html"><img src="Publicidad%20Cibergeta.jpg" alt="" width="334" height="300"></a>
+              <p><strong>Dirección:</strong> Calle Kame House 123, Colonia E-sports, CP 01010.</p>
+                <p><strong>Teléfono:</strong> (55) 1234-5678</p>
+                <p><strong>Horario:</strong> Lun-Dom: 9:00 AM - 2:00 AM</p>
+          </div>
+
+            <div class="contact-card form-col">
+                <h3>Reserva tu PC</h3>
+                <form>
+                    <div class="form-group">
+                        <label>Nombre de Usuario / Guerrero:</label>
+                        <input type="text" class="form-control" placeholder="Ej. Son Goku">
+                    </div>
+                    <div class="form-group">
+                        <label>Zona deseada:</label>
+                        <select class="form-control" style="width: 100%;">
+                            <option>Zona Saiyan (Nivel 1)</option>
+                            <option>Zona Elite (Nivel Dios)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Mensaje o especificaciones:</label>
+                        <textarea class="form-control" placeholder="Dinos qué día y a qué hora vienes..."></textarea>
+                    </div>
+                    <button type="button" class="btn">Enviar Transmisión</button>
+                </form>
+            </div>
+
+            <div class="contact-card faq-col">
+                <h3>Reglamento y FAQ</h3>
+                
+                <div class="faq-item">
+                    <h4>¿Se puede ingresar alimentos externos?</h4>
+                    <p>No, guerrero. Para eso contamos con nuestra propia zona de Snacks con recargas de energía oficiales.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>¿Puedo llevar mis propios periféricos?</h4>
+                    <p>¡Claro! Puedes conectar tus propios audífonos, mouse o teclado en los puertos frontales de nuestras PCs.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>¿Hay tolerancia para las reservas?</h4>
+                    <p>Mantenemos tu lugar guardado por un máximo de 15 minutos. Pasado ese tiempo, la PC se libera para el público.</p>
+                </div>
+            </div>
+
+        </section>
+    </div>
+
+</body>
+</html>
